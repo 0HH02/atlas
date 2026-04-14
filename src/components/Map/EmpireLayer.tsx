@@ -48,11 +48,9 @@ const labelLayer = {
 export function EmpireLayer({ data }: EmpireLayerProps) {
   return (
     <Source id="empires" type="geojson" data={data}>
-      {/* @ts-expect-error MapLibre layer spec types are loosely matched */}
       <Layer {...fillLayer} />
-      {/* @ts-expect-error MapLibre layer spec types are loosely matched */}
       <Layer {...borderLayer} />
-      {/* @ts-expect-error MapLibre layer spec types are loosely matched */}
+      {/* @ts-expect-error MapLibre layer spec types are loosely matched (text-field) */}
       <Layer {...labelLayer} />
     </Source>
   );
