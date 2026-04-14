@@ -1,0 +1,70 @@
+{
+  "id": "persa",
+  "nombre": "Imperio Persa (Aqueménida)",
+  "color": "#C9A84C",
+  "colorBorde": "#8B7333",
+  "periodo": { "inicio": -550, "fin": -330 },
+  "capital": { "nombre": "Persépolis", "coords": [52.89, 29.93] },
+  "snapshots": [
+    {
+      "año": -550,
+      "etiqueta": "Fundación por Ciro II el Grande",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [48.0, 27.0], [50.0, 28.5], [52.0, 29.0], [54.0, 28.0],
+            [56.0, 27.5], [57.0, 29.0], [56.0, 31.0], [54.0, 33.0],
+            [52.0, 34.0], [50.0, 33.5], [48.5, 32.0], [47.0, 30.0],
+            [48.0, 27.0]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -500,
+      "etiqueta": "Máxima extensión bajo Darío I",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [26.0, 31.0], [28.0, 31.5], [30.0, 31.0], [32.0, 31.5],
+            [34.5, 32.0], [36.0, 33.0], [38.0, 34.0], [40.0, 36.0],
+            [42.0, 37.5], [44.0, 38.0], [48.0, 38.5], [51.0, 38.0],
+            [54.0, 37.5], [57.0, 37.0], [60.0, 36.5], [63.0, 36.0],
+            [66.0, 35.0], [68.0, 33.0], [70.0, 30.0], [70.0, 27.0],
+            [68.0, 25.0], [65.0, 25.5], [62.0, 26.0], [58.0, 25.5],
+            [55.0, 24.0], [52.0, 23.5], [48.0, 24.0], [44.0, 27.0],
+            [40.0, 28.0], [36.0, 29.0], [33.0, 30.0], [30.0, 29.5],
+            [28.0, 30.0], [26.0, 31.0]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -334,
+      "etiqueta": "Víspera de la invasión de Alejandro",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [27.0, 31.0], [29.0, 31.5], [32.0, 32.0], [35.0, 33.0],
+            [38.0, 35.0], [41.0, 37.0], [44.0, 37.5], [48.0, 38.0],
+            [52.0, 37.5], [56.0, 37.0], [60.0, 36.0], [64.0, 35.0],
+            [67.0, 33.0], [69.0, 30.0], [68.0, 27.0], [65.0, 25.5],
+            [60.0, 25.0], [55.0, 24.0], [50.0, 23.5], [46.0, 25.0],
+            [42.0, 27.0], [38.0, 28.5], [34.0, 29.5], [30.0, 29.0],
+            [27.0, 31.0]
+          ]]
+        }
+      }
+    }
+  ],
+  "descripcion": "El Imperio Aqueménida fue el primer gran imperio persa, fundado por Ciro II en 550 a.C. En su apogeo bajo Darío I, se extendía desde Egipto y Tracia en el oeste hasta el valle del Indo en el este, gobernando sobre 44% de la población mundial. Su sistema de satrapías, la Ruta Real y el respeto a las culturas locales lo convirtieron en un modelo de administración imperial."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "aristipo",
+  "nombre": "Aristipo de Cirene",
+  "nacimiento": {
+    "año": -435,
+    "lugar": "Cirene",
+    "coords": [
+      21.86,
+      32.82
+    ]
+  },
+  "muerte": {
+    "año": -356,
+    "lugar": "Cirene",
+    "coords": [
+      21.86,
+      32.82
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador del cirenaísmo",
+  "eventos": [
+    {
+      "año": -410,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Acude a Sócrates; interpreta el placer presente como criterio supremo del bien."
+    },
+    {
+      "año": -390,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Acompaña a la corte de Dionisio II; anécdotas sobre pago por enseñanza."
+    },
+    {
+      "año": -370,
+      "lugar": {
+        "nombre": "Cirene",
+        "coords": [
+          21.86,
+          32.82
+        ]
+      },
+      "descripcion": "Retorna a Cirene y funda la escuela hedonista (Metaedro y Anniceris continúan la línea)."
+    },
+    {
+      "año": -356,
+      "lugar": {
+        "nombre": "Cirene",
+        "coords": [
+          21.86,
+          32.82
+        ]
+      },
+      "descripcion": "Muere en Libia; el placer moderado y el control del momento definen su legado."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "socrates",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -410,
+        -399
+      ],
+      "descripcion": "Socrático heterodoxo: traduce la areté en experiencia hedónica inmediata."
+    },
+    {
+      "id": "platon",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -390,
+        -356
+      ],
+      "descripcion": "Críticas mutuas implícitas: ética del placer frente a la del conocimiento puro."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Cirene",
+        "coords": [
+          21.86,
+          32.82
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -410,
+      "descripcion": "Viaje formativo hacia el centro del pensamiento socrático."
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "año": -390,
+      "descripcion": "Estancia en la corte siciliana."
+    },
+    {
+      "desde": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "hasta": {
+        "nombre": "Cirene",
+        "coords": [
+          21.86,
+          32.82
+        ]
+      },
+      "año": -375,
+      "descripcion": "Regreso a la polis cirenaica para enseñar."
+    }
+  ],
+  "descripcion": "Aristipo funda el hedonismo griego: el placer corporal inmediato, vivido con prudencia, es el telos. Su escuela en Cirene rivaliza con la Academia platónica. La tradición lo presenta como cortesano ingenioso y maestro itinerante.",
+  "imagen": "/portraits/aristipo.jpg"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "democrito",
+  "nombre": "Demócrito de Abdera",
+  "nacimiento": {
+    "año": -460,
+    "lugar": "Abdera",
+    "coords": [
+      24.97,
+      40.93
+    ]
+  },
+  "muerte": {
+    "año": -370,
+    "lugar": "Abdera",
+    "coords": [
+      24.97,
+      40.93
+    ]
+  },
+  "ocupacion": "Filósofo naturalista — Atomismo",
+  "eventos": [
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Abdera",
+        "coords": [
+          24.97,
+          40.93
+        ]
+      },
+      "descripcion": "Sistematiza el atomismo de Leucipo: átomos y vacío, determinismo mecánico."
+    },
+    {
+      "año": -430,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Visita Atenas según la anécdota: nadie lo conoce, pese a su saber."
+    },
+    {
+      "año": -400,
+      "lugar": {
+        "nombre": "Abdera",
+        "coords": [
+          24.97,
+          40.93
+        ]
+      },
+      "descripcion": "Escribe sobre ética: euthymía (bienestar sereno) como fin."
+    },
+    {
+      "año": -370,
+      "lugar": {
+        "nombre": "Abdera",
+        "coords": [
+          24.97,
+          40.93
+        ]
+      },
+      "descripcion": "Longevidad legendaria; muere en su ciudad natal."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "protagoras",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -490,
+        -420
+      ],
+      "descripcion": "Abdera como foco intelectual; relación debatida en la doxografía."
+    },
+    {
+      "id": "socrates",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -440,
+        -399
+      ],
+      "descripcion": "No hay testimonio de encuentro; Platón ignora el atomismo democriteo."
+    },
+    {
+      "id": "hipocrates",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -460,
+        -370
+      ],
+      "descripcion": "Generación del siglo IV: ciencia griega entre medicina y física."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Abdera",
+        "coords": [
+          24.97,
+          40.93
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -430,
+      "descripcion": "Viaje a Atenas narrado por la tradición biográfica."
+    }
+  ],
+  "descripcion": "Demócrito, el filósofo risueño, defiende un universo de átomos en el vacío y una ética de moderación y alegría racional. Su obra masiva se perdió en gran parte; Aristóteles y Epicuro polemizan con su física. El atomismo será rehabilitado en la modernidad.",
+  "imagen": "/portraits/democrito.jpg"
+}

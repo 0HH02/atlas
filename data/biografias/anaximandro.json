@@ -1,0 +1,90 @@
+{
+  "id": "anaximandro",
+  "nombre": "Anaximandro",
+  "nacimiento": {
+    "año": -610,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "muerte": {
+    "año": -545,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "ocupacion": "Filósofo naturalista — Escuela jónica (presocrático)",
+  "eventos": [
+    {
+      "año": -600,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Desarrolla el concepto del ápeiron (lo ilimitado) como arjé anterior a los elementos particulares."
+    },
+    {
+      "año": -560,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Propone un modelo cósmico: Tierra cilíndrica en equilibrio, cielos con anillos de fuego."
+    },
+    {
+      "año": -550,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Reflexiona sobre la justicia cósmica y ciclos de nacimiento y destrucción en la physis."
+    },
+    {
+      "año": -545,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Muere en Mileto; se le atribuye un mapa del mundo y una obra Sobre la naturaleza (fragmentos)."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "tales_mileto",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -610,
+        -546
+      ],
+      "descripcion": "Tradición escolar milesia: continúa y transforma el proyecto de Tales."
+    },
+    {
+      "id": "anaximenes",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -585,
+        -545
+      ],
+      "descripcion": "Discípulo y tercer gran milesio; afina el monismo material."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Anaximandro es el primer pensador del que conservamos un texto (fragmentos). Sustituye el agua de Tales por el ápeiron como principio indeterminado y elabora una cosmología matemática y moral (dike cósmica). Su influencia marca la segunda generación de la escuela jónica.",
+  "imagen": "/portraits/anaximandro.jpg"
+}

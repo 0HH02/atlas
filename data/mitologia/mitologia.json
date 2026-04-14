@@ -1,0 +1,74 @@
+[
+  {
+    "id": "delfos",
+    "nombre": "Oráculo de Delfos",
+    "tipo": "oraculo",
+    "coords": [22.50, 38.48],
+    "periodo": { "inicio": -800, "fin": -390 },
+    "descripcion": "Santuario panhelénico dedicado a Apolo, sede de la Pitia. Centro espiritual del mundo griego donde acudían reyes y ciudades a consultar el oráculo antes de guerras, fundaciones y decisiones trascendentales.",
+    "color": "#9B59B6"
+  },
+  {
+    "id": "olimpia",
+    "nombre": "Santuario de Olimpia",
+    "tipo": "templo",
+    "coords": [21.63, 37.64],
+    "periodo": { "inicio": -776, "fin": -393 },
+    "descripcion": "Sede de los Juegos Olímpicos celebrados cada cuatro años en honor a Zeus. Albergaba la estatua criselefantina de Zeus, una de las Siete Maravillas del Mundo Antiguo.",
+    "color": "#E67E22"
+  },
+  {
+    "id": "eleusinios",
+    "nombre": "Misterios de Eleusis",
+    "tipo": "misterio",
+    "coords": [23.54, 38.04],
+    "periodo": { "inicio": -600, "fin": -392 },
+    "descripcion": "Los Misterios Eleusinos, dedicados a Deméter y Perséfone, eran los rituales de iniciación más prestigiosos del mundo antiguo. Prometían a los iniciados una vida dichosa en el más allá.",
+    "color": "#8E44AD"
+  },
+  {
+    "id": "dodona",
+    "nombre": "Oráculo de Dodona",
+    "tipo": "oraculo",
+    "coords": [20.79, 39.55],
+    "periodo": { "inicio": -1000, "fin": -167 },
+    "descripcion": "El oráculo más antiguo de Grecia, dedicado a Zeus. Los sacerdotes interpretaban el susurro de las hojas de una encina sagrada y el sonido de calderos de bronce.",
+    "color": "#9B59B6"
+  },
+  {
+    "id": "karnak",
+    "nombre": "Templo de Karnak",
+    "tipo": "templo",
+    "coords": [32.66, 25.72],
+    "periodo": { "inicio": -1550, "fin": -30 },
+    "descripcion": "El mayor complejo de templos del Antiguo Egipto, dedicado a Amón-Ra. Construido y ampliado durante más de 1500 años, con su imponente sala hipóstila de 134 columnas gigantes.",
+    "color": "#D4A843"
+  },
+  {
+    "id": "siwa",
+    "nombre": "Oráculo de Siwa (Amón)",
+    "tipo": "oraculo",
+    "coords": [25.52, 29.20],
+    "periodo": { "inicio": -600, "fin": -30 },
+    "descripcion": "Oráculo del dios Amón en el oasis de Siwa. Alejandro Magno lo visitó en 331 a.C. para ser reconocido como hijo de Zeus-Amón, legitimando su dominio sobre Egipto.",
+    "color": "#D4A843"
+  },
+  {
+    "id": "persepolis_templo",
+    "nombre": "Persépolis — Apadana",
+    "tipo": "templo",
+    "coords": [52.89, 29.93],
+    "periodo": { "inicio": -515, "fin": -330 },
+    "descripcion": "La sala de audiencias ceremonial del Imperio Persa, donde delegaciones de todos los pueblos del imperio presentaban tributo al Rey de Reyes durante el Nowruz (Año Nuevo persa).",
+    "color": "#C9A84C"
+  },
+  {
+    "id": "babilonia_puerta",
+    "nombre": "Puerta de Ishtar",
+    "tipo": "templo",
+    "coords": [44.42, 32.54],
+    "periodo": { "inicio": -575, "fin": -330 },
+    "descripcion": "Monumental puerta de la ciudad de Babilonia, decorada con ladrillos esmaltados en azul y relieves de dragones (mushussu) y toros. Dedicada a Ishtar, diosa del amor y la guerra.",
+    "color": "#3498DB"
+  }
+]

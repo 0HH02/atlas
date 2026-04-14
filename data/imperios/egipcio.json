@@ -1,0 +1,64 @@
+{
+  "id": "egipcio",
+  "nombre": "Antiguo Egipto",
+  "color": "#D4A843",
+  "colorBorde": "#A07830",
+  "periodo": { "inicio": -1550, "fin": -30 },
+  "capital": { "nombre": "Tebas / Alejandría", "coords": [32.66, 25.70] },
+  "snapshots": [
+    {
+      "año": -1550,
+      "etiqueta": "Imperio Nuevo — XVIII Dinastía",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [25.0, 31.5], [28.0, 31.2], [30.0, 31.5], [32.0, 31.8],
+            [34.5, 31.0], [35.5, 30.0], [36.0, 28.0], [35.5, 26.0],
+            [35.0, 24.0], [34.0, 22.0], [33.0, 20.0], [32.5, 18.0],
+            [31.5, 18.5], [30.5, 20.0], [30.0, 22.0], [29.5, 24.0],
+            [28.0, 26.0], [26.0, 28.0], [25.0, 30.0], [25.0, 31.5]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -670,
+      "etiqueta": "Periodo Tardío — entre imperios",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [25.0, 31.5], [28.0, 31.2], [30.5, 31.5], [32.5, 31.0],
+            [33.0, 30.0], [33.0, 28.0], [32.5, 26.0], [32.0, 24.0],
+            [31.5, 22.0], [31.0, 21.0], [30.0, 22.0], [29.0, 24.0],
+            [28.0, 26.0], [26.5, 28.5], [25.5, 30.0], [25.0, 31.5]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -250,
+      "etiqueta": "Egipto Ptolemaico",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [25.0, 31.8], [27.5, 31.5], [30.0, 31.8], [32.5, 32.0],
+            [34.0, 31.5], [35.0, 30.0], [36.0, 28.5], [35.5, 27.0],
+            [34.5, 25.0], [33.5, 23.0], [33.0, 21.0], [32.0, 19.5],
+            [31.0, 20.0], [30.0, 22.0], [29.0, 24.0], [27.5, 26.5],
+            [26.0, 28.5], [25.0, 30.5], [25.0, 31.8]
+          ]]
+        }
+      }
+    }
+  ],
+  "descripcion": "La civilización del Antiguo Egipto floreció a lo largo del Nilo durante más de tres milenios. El Imperio Nuevo (1550-1070 a.C.) marcó su cénit militar y cultural, con faraones como Tutmosis III y Ramsés II. Tras siglos de dominación persa y macedonia, la dinastía ptolemaica mantuvo la identidad egipcia hasta la conquista romana en el 30 a.C."
+}

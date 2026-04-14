@@ -1,0 +1,109 @@
+{
+  "id": "hipocrates",
+  "nombre": "Hipócrates de Cos",
+  "nacimiento": {
+    "año": -460,
+    "lugar": "Cos",
+    "coords": [
+      27.29,
+      36.89
+    ]
+  },
+  "muerte": {
+    "año": -370,
+    "lugar": "Larisa",
+    "coords": [
+      22.42,
+      39.64
+    ]
+  },
+  "ocupacion": "Médico — Corpus hipocrático (escuela)",
+  "eventos": [
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Cos",
+        "coords": [
+          27.29,
+          36.89
+        ]
+      },
+      "descripcion": "Enseña y practica la medicina en la isla; reputación panhelénica."
+    },
+    {
+      "año": -420,
+      "lugar": {
+        "nombre": "Cos",
+        "coords": [
+          27.29,
+          36.89
+        ]
+      },
+      "descripcion": "Sistematiza observaciones clínicas que atribuirá la escuela al Corpus hipocrático."
+    },
+    {
+      "año": -400,
+      "lugar": {
+        "nombre": "Cos",
+        "coords": [
+          27.29,
+          36.89
+        ]
+      },
+      "descripcion": "La escuela cosí separa la enfermedad de la magia; observación clínica y prognosis."
+    },
+    {
+      "año": -380,
+      "lugar": {
+        "nombre": "Tesalia",
+        "coords": [
+          22.42,
+          39.64
+        ]
+      },
+      "descripcion": "Tradición tardía: últimos años y muerte en Larisa (Tesalia)."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "democrito",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -460,
+        -370
+      ],
+      "descripcion": "Leyendas posteriores los vinculan; ambos simbolizan el saber griego del siglo IV."
+    },
+    {
+      "id": "platon",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -428,
+        -370
+      ],
+      "descripcion": "Platón menciona la medicina como modelo de técnica (Fedro, Gorgias)."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Cos",
+        "coords": [
+          27.29,
+          36.89
+        ]
+      },
+      "hasta": {
+        "nombre": "Larisa",
+        "coords": [
+          22.42,
+          39.64
+        ]
+      },
+      "año": -380,
+      "descripcion": "Desplazamiento final según biografías helenísticas."
+    }
+  ],
+  "descripcion": "Hipócrates encarna la medicina griega clásica: observación, ética del médico y teorías humoralistas atribuidas a su escuela. El Corpus hipocrático es obra colectiva; el Juramento resume valores profesionales duraderos. Su figura histórica se confunde con la leyenda.",
+  "imagen": "/portraits/hipocrates.jpg"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#F5F0E8" stroke="#B08D57" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="26" ry="26" fill="none" stroke="#C9A84C" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <path d="M10 32 Q20 28 32 30 Q44 32 54 28" fill="none" stroke="#7BA7BC" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 38 Q24 34 32 36 Q40 38 52 34" fill="none" stroke="#7BA7BC" stroke-width="1" opacity="0.4"/>
+  <path d="M20 22 L26 18 L34 20 L38 16 L44 20 L38 24 L34 22 L28 24 Z" fill="#C9A84C" opacity="0.5" stroke="#8B7333" stroke-width="0.5"/>
+  <path d="M22 36 L28 34 L32 38 L36 34 L42 38 L36 42 L32 40 L28 42 Z" fill="#5B8DBE" opacity="0.4" stroke="#3A6B9F" stroke-width="0.5"/>
+  <text x="32" y="55" text-anchor="middle" font-family="serif" font-size="10" font-weight="bold" fill="#2C1810">ADA</text>
+</svg>

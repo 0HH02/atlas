@@ -1,0 +1,172 @@
+{
+  "id": "herodoto",
+  "nombre": "Heródoto de Halicarnaso",
+  "nacimiento": {
+    "año": -484,
+    "lugar": "Halicarnaso",
+    "coords": [
+      27.42,
+      37.04
+    ]
+  },
+  "muerte": {
+    "año": -425,
+    "lugar": "Turios",
+    "coords": [
+      16.47,
+      39.74
+    ]
+  },
+  "ocupacion": "Historiador — Padre de la Historia",
+  "eventos": [
+    {
+      "año": -460,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Llega a Atenas y se relaciona con el círculo de Pericles"
+    },
+    {
+      "año": -454,
+      "lugar": {
+        "nombre": "Egipto",
+        "coords": [
+          31.23,
+          30.04
+        ]
+      },
+      "descripcion": "Viaja extensamente por Egipto, documenta costumbres y monumentos"
+    },
+    {
+      "año": -450,
+      "lugar": {
+        "nombre": "Babilonia",
+        "coords": [
+          44.42,
+          32.54
+        ]
+      },
+      "descripcion": "Visita las ruinas de Babilonia y el imperio persa"
+    },
+    {
+      "año": -443,
+      "lugar": {
+        "nombre": "Turios",
+        "coords": [
+          16.47,
+          39.74
+        ]
+      },
+      "descripcion": "Participa en la fundación de la colonia panhelénica de Turios"
+    }
+  ],
+  "contactos": [
+    {
+      "id": "pericles",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -460,
+        -429
+      ],
+      "descripcion": "Frecuentó el círculo intelectual de Pericles en Atenas"
+    },
+    {
+      "id": "sofocles",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -460,
+        -430
+      ],
+      "descripcion": "Amistad con el dramaturgo; Sófocles le dedicó una oda"
+    },
+    {
+      "id": "tucidides",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -445,
+        -425
+      ],
+      "descripcion": "Tucídides criticó su método, pero continuó su obra"
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Halicarnaso",
+        "coords": [
+          27.42,
+          37.04
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -460,
+      "descripcion": "Emigra de su ciudad natal a la Atenas de Pericles"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Menfis",
+        "coords": [
+          31.23,
+          30.04
+        ]
+      },
+      "año": -454,
+      "descripcion": "Gran viaje a Egipto"
+    },
+    {
+      "desde": {
+        "nombre": "Egipto",
+        "coords": [
+          31.23,
+          30.04
+        ]
+      },
+      "hasta": {
+        "nombre": "Babilonia",
+        "coords": [
+          44.42,
+          32.54
+        ]
+      },
+      "año": -450,
+      "descripcion": "Travesía al corazón del imperio persa"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Turios",
+        "coords": [
+          16.47,
+          39.74
+        ]
+      },
+      "año": -443,
+      "descripcion": "Se establece en la nueva colonia de la Magna Grecia"
+    }
+  ],
+  "descripcion": "Heródoto es considerado el padre de la Historia. Sus 'Historias', en nueve libros, narran las Guerras Médicas entre griegos y persas, pero también constituyen una enciclopedia etnográfica del mundo antiguo. Sus extensos viajes por Egipto, Babilonia, Escitia y Grecia le proporcionaron testimonios de primera mano que combinó con tradición oral y observación directa.",
+  "imagen": "/portraits/herodoto.jpg"
+}

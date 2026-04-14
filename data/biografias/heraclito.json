@@ -1,0 +1,90 @@
+{
+  "id": "heraclito",
+  "nombre": "Heráclito de Éfeso",
+  "nacimiento": {
+    "año": -540,
+    "lugar": "Éfeso",
+    "coords": [
+      27.34,
+      37.94
+    ]
+  },
+  "muerte": {
+    "año": -480,
+    "lugar": "Éfeso",
+    "coords": [
+      27.34,
+      37.94
+    ]
+  },
+  "ocupacion": "Filósofo — Escuela jónica (presocrático)",
+  "eventos": [
+    {
+      "año": -513,
+      "lugar": {
+        "nombre": "Éfeso",
+        "coords": [
+          27.34,
+          37.94
+        ]
+      },
+      "descripcion": "Renuncia a la basileía en favor de su hermano; rechaza el poder político en la polis."
+    },
+    {
+      "año": -500,
+      "lugar": {
+        "nombre": "Éfeso",
+        "coords": [
+          27.34,
+          37.94
+        ]
+      },
+      "descripcion": "Elabora el discurso sobre el logos común y el fuego como medida del cambio (panta rhei)."
+    },
+    {
+      "año": -490,
+      "lugar": {
+        "nombre": "Éfeso",
+        "coords": [
+          27.34,
+          37.94
+        ]
+      },
+      "descripcion": "Sostiene la tensión de contrarios: la guerra como padre de todas las cosas."
+    },
+    {
+      "año": -480,
+      "lugar": {
+        "nombre": "Éfeso",
+        "coords": [
+          27.34,
+          37.94
+        ]
+      },
+      "descripcion": "Muere en Éfeso; su obra Sobre la naturaleza sobrevive en aforismos oscuros (fragmentos)."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "parmenides",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -500,
+        -480
+      ],
+      "descripcion": "Dialéctica del ser y del devenir: la posteridad los enfrenta como polos del presocraticismo."
+    },
+    {
+      "id": "pitagoras",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -540,
+        -495
+      ],
+      "descripcion": "Ambos innovan en cosmología y enigma del alma; contacto directo no documentado."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Heráclito, el Oscuro, condensa su pensamiento en oráculos sobre el fuego, el logos y el flujo universal. Critica la doxa popular y a los pitagóricos; su estilo deliberadamente enigmático marcará la metafísica occidental. Casi todo nos llega por citas de filósofos posteriores.",
+  "imagen": "/portraits/heraclito.jpg"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "aristoteles",
+  "nombre": "Aristóteles",
+  "nacimiento": {
+    "año": -384,
+    "lugar": "Estagira",
+    "coords": [
+      23.77,
+      40.52
+    ]
+  },
+  "muerte": {
+    "año": -322,
+    "lugar": "Calcis",
+    "coords": [
+      23.6,
+      38.46
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador del Liceo",
+  "eventos": [
+    {
+      "año": -367,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Ingresa en la Academia de Platón a los 17 años"
+    },
+    {
+      "año": -347,
+      "lugar": {
+        "nombre": "Asos",
+        "coords": [
+          26.34,
+          39.49
+        ]
+      },
+      "descripcion": "Tras la muerte de Platón, se traslada a Asos con Hermias"
+    },
+    {
+      "año": -343,
+      "lugar": {
+        "nombre": "Pella",
+        "coords": [
+          22.52,
+          40.76
+        ]
+      },
+      "descripcion": "Filipo II lo contrata como tutor del joven Alejandro"
+    },
+    {
+      "año": -335,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Funda el Liceo (escuela peripatética)"
+    },
+    {
+      "año": -323,
+      "lugar": {
+        "nombre": "Calcis",
+        "coords": [
+          23.6,
+          38.46
+        ]
+      },
+      "descripcion": "Huye de Atenas tras la muerte de Alejandro; muere al año siguiente"
+    }
+  ],
+  "contactos": [
+    {
+      "id": "platon",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -367,
+        -347
+      ],
+      "descripcion": "Estudió 20 años en la Academia de Platón"
+    },
+    {
+      "id": "alejandro_magno",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -343,
+        -335
+      ],
+      "descripcion": "Tutor de Alejandro Magno en Pella"
+    },
+    {
+      "id": "teofrasto",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -335,
+        -322
+      ],
+      "descripcion": "Sucesor de Aristóteles en el Liceo"
+    },
+    {
+      "id": "hermias",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -347,
+        -341
+      ],
+      "descripcion": "Gobernante de Asos; suegro y protector de Aristóteles"
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Estagira",
+        "coords": [
+          23.77,
+          40.52
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -367,
+      "descripcion": "Viaja a Atenas para estudiar en la Academia"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Asos",
+        "coords": [
+          26.34,
+          39.49
+        ]
+      },
+      "año": -347,
+      "descripcion": "Se traslada a Asia Menor tras la muerte de Platón"
+    },
+    {
+      "desde": {
+        "nombre": "Asos",
+        "coords": [
+          26.34,
+          39.49
+        ]
+      },
+      "hasta": {
+        "nombre": "Pella",
+        "coords": [
+          22.52,
+          40.76
+        ]
+      },
+      "año": -343,
+      "descripcion": "Llamado por Filipo II como tutor de Alejandro"
+    },
+    {
+      "desde": {
+        "nombre": "Pella",
+        "coords": [
+          22.52,
+          40.76
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -335,
+      "descripcion": "Regresa a Atenas y funda el Liceo"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Calcis",
+        "coords": [
+          23.6,
+          38.46
+        ]
+      },
+      "año": -323,
+      "descripcion": "Huye de Atenas tras la muerte de Alejandro"
+    }
+  ],
+  "descripcion": "Aristóteles de Estagira fue el más prolífico pensador de la Antigüedad. Alumno de Platón durante dos décadas y tutor de Alejandro Magno, fundó el Liceo en Atenas en 335 a.C. Sus obras abarcan lógica, metafísica, ética, política, biología y poética, estableciendo los fundamentos de la ciencia occidental durante dos milenios.",
+  "imagen": "/portraits/aristoteles.jpg"
+}

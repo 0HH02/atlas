@@ -1,0 +1,118 @@
+{
+  "id": "protagoras",
+  "nombre": "Protágoras de Abdera",
+  "nacimiento": {
+    "año": -490,
+    "lugar": "Abdera",
+    "coords": [
+      24.97,
+      40.93
+    ]
+  },
+  "muerte": {
+    "año": -420,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Sofista — Retórica y teoría del conocimiento",
+  "eventos": [
+    {
+      "año": -450,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Ejerce como sofista célebre; enseña areté y argumentación a la élite política."
+    },
+    {
+      "año": -433,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Formulación del homo mensura: el hombre es la medida de todas las cosas."
+    },
+    {
+      "año": -430,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Se le atribuye obra Sobre los dioses; la tradición relata proceso y destierro o naufragio."
+    },
+    {
+      "año": -420,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Fin de su vida en el contexto de la crisis del siglo V a.C.; obra conservada en fragmentos."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "democrito",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -490,
+        -420
+      ],
+      "descripcion": "La tradición lo vincula a la escuela abderita y al atomismo."
+    },
+    {
+      "id": "socrates",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -450,
+        -399
+      ],
+      "descripcion": "Platón dramatiza su encuentro en el diálogo homónimo."
+    },
+    {
+      "id": "hipocrates",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -460,
+        -420
+      ],
+      "descripcion": "Mundo griego del siglo V: medicina y sofística en expansión."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Abdera",
+        "coords": [
+          24.97,
+          40.93
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -450,
+      "descripcion": "Traslado a Atenas como sofista itinerante."
+    }
+  ],
+  "descripcion": "Protágoras es el sofista por antonomasia: relativismo cognitivo, agnosticismos sobre los dioses y técnica del discurso. Su fama atrajo a Pericles y a la juventud ateniense; Platón y Aristóteles polemizan con sus tesis. Casi solo subsisten fragmentos.",
+  "imagen": "/portraits/protagoras.jpg"
+}

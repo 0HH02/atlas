@@ -1,0 +1,99 @@
+{
+  "id": "tales_mileto",
+  "nombre": "Tales de Mileto",
+  "nacimiento": {
+    "año": -624,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "muerte": {
+    "año": -546,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "ocupacion": "Filósofo y matemático — Escuela jónica (presocrático)",
+  "eventos": [
+    {
+      "año": -585,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Se le atribuye la predicción del eclipse que interrumpió la batalla entre medos y lidios (tradición herodotea)."
+    },
+    {
+      "año": -580,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Reflexiona sobre el arjé: el agua como principio de todas las cosas y el paso del mito al logos."
+    },
+    {
+      "año": -547,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Contribuye a la geometría práctica y a la idea de una Tierra flotante sobre el agua."
+    },
+    {
+      "año": -546,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Fin de su vida en la polis jónica; la tradición lo vincula a la sabiduría de los Siete Sabios."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "anaximandro",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -610,
+        -546
+      ],
+      "descripcion": "Sucesor intelectual en Mileto; sistematiza el cosmos sin reducir el arjé a un solo elemento."
+    },
+    {
+      "id": "anaximenes",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -585,
+        -546
+      ],
+      "descripcion": "Tercera generación milesia; refina la cosmología jónica."
+    },
+    {
+      "id": "pitagoras",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -570,
+        -546
+      ],
+      "descripcion": "Figuras del mundo griego arcaico; la tradición posterior los asocia al nacimiento de la filosofía."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Tales de Mileto suele considerarse el primer filósofo en sentido técnico: busca explicaciones naturales del cosmos. Atribuye al agua el papel de arjé, anticipa reflexión geométrica y astronómica y, según Heródoto, estaría vinculado al eclipse de 585 a.C. Casi nada de su obra se conserva.",
+  "imagen": "/portraits/tales_mileto.jpg"
+}

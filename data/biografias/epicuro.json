@@ -1,0 +1,136 @@
+{
+  "id": "epicuro",
+  "nombre": "Epicuro de Samos",
+  "nacimiento": {
+    "año": -341,
+    "lugar": "Samos",
+    "coords": [
+      26.97,
+      37.69
+    ]
+  },
+  "muerte": {
+    "año": -270,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador del epicureísmo",
+  "eventos": [
+    {
+      "año": -323,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Se establece en Atenas tras la muerte de Alejandro; milita y estudia las escuelas helenísticas."
+    },
+    {
+      "año": -307,
+      "lugar": {
+        "nombre": "Mitilene",
+        "coords": [
+          26.56,
+          39.11
+        ]
+      },
+      "descripcion": "Enseña brevemente en Lesbos antes de consolidar su comunidad."
+    },
+    {
+      "año": -306,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Compra el Jardín: comunidad filosófica inclusiva (hombres, mujeres, esclavos)."
+    },
+    {
+      "año": -270,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Muere tras dictar cartas y máximas; el epicureísmo se expande por el mundo grecorromano."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "democrito",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -306,
+        -270
+      ],
+      "descripcion": "Recibe el atomismo a través de la tradición; lo reinterpreta contra el fatalismo."
+    },
+    {
+      "id": "zenon_citio",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -300,
+        -262
+      ],
+      "descripcion": "Atenas helenística: estoicos y epicúreos rivalizan en ética y física."
+    },
+    {
+      "id": "aristoteles",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -341,
+        -322
+      ],
+      "descripcion": "Infancia en el final del período clásico; reacciona frente al legado académico y peripatético."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Samos",
+        "coords": [
+          26.97,
+          37.69
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -323,
+      "descripcion": "Llegada a la metrópolis tras los Diadochos."
+    },
+    {
+      "desde": {
+        "nombre": "Mitilene",
+        "coords": [
+          26.56,
+          39.11
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -307,
+      "descripcion": "Regreso para fundar el Jardín."
+    }
+  ],
+  "descripcion": "Epicuro define el placer como ausencia de dolor (aponía) y la mente tranquila (ataraxia). Su carta a Meneceo y el tetrafármaco resumen una ética materialista y amistosa. El Jardín contrasta con la Stoa y perpetúa el legado atómico sin fatalismo.",
+  "imagen": "/portraits/epicuro.jpg"
+}

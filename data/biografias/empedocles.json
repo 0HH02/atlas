@@ -1,0 +1,90 @@
+{
+  "id": "empedocles",
+  "nombre": "Empédocles de Acragas",
+  "nacimiento": {
+    "año": -490,
+    "lugar": "Acragas (Agrigento)",
+    "coords": [
+      13.58,
+      37.31
+    ]
+  },
+  "muerte": {
+    "año": -430,
+    "lugar": "Acragas (Agrigento)",
+    "coords": [
+      13.58,
+      37.31
+    ]
+  },
+  "ocupacion": "Filósofo naturalista — Presocrático",
+  "eventos": [
+    {
+      "año": -470,
+      "lugar": {
+        "nombre": "Acragas (Agrigento)",
+        "coords": [
+          13.58,
+          37.31
+        ]
+      },
+      "descripcion": "Participa en la vida política de la ciudad; se le atribuye un periodo democrático."
+    },
+    {
+      "año": -460,
+      "lugar": {
+        "nombre": "Acragas (Agrigento)",
+        "coords": [
+          13.58,
+          37.31
+        ]
+      },
+      "descripcion": "Sistematiza cuatro raíces (fuego, aire, tierra, agua) y las fuerzas de Amor y Odio."
+    },
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Acragas (Agrigento)",
+        "coords": [
+          13.58,
+          37.31
+        ]
+      },
+      "descripcion": "Escribe Sobre la naturaleza y Purificaciones; mezcla física y doctrina de la transmigración."
+    },
+    {
+      "año": -430,
+      "lugar": {
+        "nombre": "Acragas (Agrigento)",
+        "coords": [
+          13.58,
+          37.31
+        ]
+      },
+      "descripcion": "La leyenda lo envuelve (Etna); muerte en Sicilia occidental según tradiciones divergentes."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "parmenides",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -490,
+        -450
+      ],
+      "descripcion": "Responde al eleatismo con pluralismo elemental y ciclos cósmicos."
+    },
+    {
+      "id": "protagoras",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -490,
+        -420
+      ],
+      "descripcion": "Mundo intelectual del siglo V: sofistas y físicos en diálogo."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Empédocles une cosmología y religión: los cuatro elementos se mezclan y separan por Filia y Neikos en ciclos eternos. Su poesía filosófica influye en la medicina hipocrática y en Platón. Los testimonios mezclan biografía y mito.",
+  "imagen": "/portraits/empedocles.jpg"
+}

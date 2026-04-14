@@ -1,0 +1,127 @@
+{
+  "id": "diogenes_sinope",
+  "nombre": "Diógenes de Sinope",
+  "nacimiento": {
+    "año": -412,
+    "lugar": "Sinope",
+    "coords": [
+      35.15,
+      42.03
+    ]
+  },
+  "muerte": {
+    "año": -323,
+    "lugar": "Corinto",
+    "coords": [
+      22.93,
+      37.94
+    ]
+  },
+  "ocupacion": "Filósofo — Cinismo",
+  "eventos": [
+    {
+      "año": -390,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Exiliado de Sinope, se instala en Atenas y escucha a Antístenes."
+    },
+    {
+      "año": -370,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Vive en un pithos; desafía convenciones, poder y Platón con provocaciones memorables."
+    },
+    {
+      "año": -330,
+      "lugar": {
+        "nombre": "Corinto",
+        "coords": [
+          22.93,
+          37.94
+        ]
+      },
+      "descripcion": "Se traslada a Corinto; encuentro legendario con Alejandro Magno."
+    },
+    {
+      "año": -323,
+      "lugar": {
+        "nombre": "Corinto",
+        "coords": [
+          22.93,
+          37.94
+        ]
+      },
+      "descripcion": "Muere el mismo año que Alejandro; el cinismo alcanza fama panhelénica."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "antistenes",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -390,
+        -365
+      ],
+      "descripcion": "Maestro intelectual aunque la relación sea tensa y no formal."
+    },
+    {
+      "id": "platon",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -380,
+        -348
+      ],
+      "descripcion": "Anécdotas de choque entre el cinismo radical y la Academia."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Sinope",
+        "coords": [
+          35.15,
+          42.03
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -390,
+      "descripcion": "Exilio y llegada a Atenas."
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Corinto",
+        "coords": [
+          22.93,
+          37.94
+        ]
+      },
+      "año": -330,
+      "descripcion": "Traslado al Istmo; predicación pública."
+    }
+  ],
+  "descripcion": "Diógenes lleva el cinismo al escándalo filosófico: autarquía extrema, desprecio del dinero y «buscar un hombre» en medio de la corrupción. No escribió; su leyenda inspira al estoicismo temprano. La pipa y el sol definen su libertad.",
+  "imagen": "/portraits/diogenes_sinope.jpg"
+}

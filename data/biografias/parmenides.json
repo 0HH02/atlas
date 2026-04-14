@@ -1,0 +1,90 @@
+{
+  "id": "parmenides",
+  "nombre": "Parménides de Elea",
+  "nacimiento": {
+    "año": -515,
+    "lugar": "Elea (Velia)",
+    "coords": [
+      15.155,
+      40.161
+    ]
+  },
+  "muerte": {
+    "año": -450,
+    "lugar": "Elea (Velia)",
+    "coords": [
+      15.155,
+      40.161
+    ]
+  },
+  "ocupacion": "Filósofo — Escuela eleática",
+  "eventos": [
+    {
+      "año": -500,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [
+          15.155,
+          40.161
+        ]
+      },
+      "descripcion": "Compone el poema Sobre la naturaleza: la vía de la verdad (ser) y la de la opinión (apariencia)."
+    },
+    {
+      "año": -485,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [
+          15.155,
+          40.161
+        ]
+      },
+      "descripcion": "Afirma que el ser es uno, ingénito, inmóvil y completo; el no-ser no puede pensarse ni decirse."
+    },
+    {
+      "año": -470,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [
+          15.155,
+          40.161
+        ]
+      },
+      "descripcion": "Fundamenta la escuela eleática; Zenón y Meliso desarrollan sus consecuencias lógicas."
+    },
+    {
+      "año": -450,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [
+          15.155,
+          40.161
+        ]
+      },
+      "descripcion": "Fin de su vida en la colonia griega de Magna Grecia."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "empedocles",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -490,
+        -450
+      ],
+      "descripcion": "Generación presocrática posterior dialoga con las consecuencias del eleatismo."
+    },
+    {
+      "id": "heraclito",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -500,
+        -480
+      ],
+      "descripcion": "Contraste sistemático entre devenir heracliteo y ser parmenídeo."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Parménides revoluciona la ontología: la razón revela un ser eterno e inmutable frente al mundo sensible. Su poema en hexámetros funda la escuela eleática y obliga a Platón y a toda la metafísica posterior a confrontar ser y apariencia.",
+  "imagen": "/portraits/parmenides.jpg"
+}

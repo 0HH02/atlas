@@ -1,0 +1,192 @@
+{
+  "id": "platon",
+  "nombre": "Platón",
+  "nacimiento": {
+    "año": -428,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "muerte": {
+    "año": -348,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador de la Academia",
+  "eventos": [
+    {
+      "año": -407,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Comienza a estudiar con Sócrates"
+    },
+    {
+      "año": -399,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Muerte de Sócrates; crisis personal y filosófica"
+    },
+    {
+      "año": -388,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Primer viaje a Sicilia; conoce a Dión y al tirano Dionisio I"
+    },
+    {
+      "año": -387,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Funda la Academia, primera institución de educación superior"
+    },
+    {
+      "año": -367,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Segundo viaje a Sicilia; intenta implementar su filosofía política"
+    }
+  ],
+  "contactos": [
+    {
+      "id": "socrates",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -407,
+        -399
+      ],
+      "descripcion": "Discípulo de Sócrates durante 8 años"
+    },
+    {
+      "id": "aristoteles",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -367,
+        -347
+      ],
+      "descripcion": "Aristóteles estudió 20 años en la Academia"
+    },
+    {
+      "id": "dion_siracusa",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -388,
+        -354
+      ],
+      "descripcion": "Aliado político en Siracusa"
+    },
+    {
+      "id": "eudoxo",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -380,
+        -350
+      ],
+      "descripcion": "Matemático y astrónomo asociado a la Academia"
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Megara",
+        "coords": [
+          23.34,
+          37.99
+        ]
+      },
+      "año": -399,
+      "descripcion": "Huye brevemente tras la muerte de Sócrates"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "año": -388,
+      "descripcion": "Primer viaje a Sicilia"
+    },
+    {
+      "desde": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -387,
+      "descripcion": "Regresa y funda la Academia"
+    },
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "año": -367,
+      "descripcion": "Segundo viaje a Sicilia"
+    }
+  ],
+  "descripcion": "Platón fue el más influyente filósofo de la tradición occidental. Discípulo de Sócrates y maestro de Aristóteles, fundó la Academia de Atenas hacia 387 a.C., que operó durante casi un milenio. Sus diálogos —la República, el Banquete, el Fedón— exploran la teoría de las Formas, la justicia, la belleza y la naturaleza del conocimiento.",
+  "imagen": "/portraits/platon.jpg"
+}

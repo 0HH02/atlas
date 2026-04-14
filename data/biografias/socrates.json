@@ -1,0 +1,108 @@
+{
+  "id": "socrates",
+  "nombre": "Sócrates",
+  "nacimiento": {
+    "año": -470,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "muerte": {
+    "año": -399,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Filósofo — Diálogo y ética (no dejó escritos)",
+  "eventos": [
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Sirve como hoplita; se distingue en Potidea y Delio según el Laches y el Banquete."
+    },
+    {
+      "año": -423,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "La comedia lo caricaturiza (Las Nubes); refuerza su imagen público de «corruptor» de la juventud."
+    },
+    {
+      "año": -406,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Desarrolla la mayéutica: el conocimiento nace del diálogo y la confesión de la ignorancia consciente."
+    },
+    {
+      "año": -399,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Procesado por impiedad y corrupción de la juventud; condenado a beber la cicuta."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "platon",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -407,
+        -399
+      ],
+      "descripcion": "Platón lo inmortaliza en diálogos; veinte años de relación filosófica."
+    },
+    {
+      "id": "antistenes",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -420,
+        -399
+      ],
+      "descripcion": "Inspiración cínica: la virtud como conocimiento y autosuficiencia."
+    },
+    {
+      "id": "aristipo",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -420,
+        -399
+      ],
+      "descripcion": "Línea hedonista cirenaica frente al intelectualismo socrático."
+    },
+    {
+      "id": "protagoras",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -450,
+        -420
+      ],
+      "descripcion": "Crítica a los sofistas en el Teeteto y el Protágoras platónicos."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Sócrates desplaza la filosofía hacia la ética y el examen de vida. No escribió; su figura es reconstrucción de Jenofonte, Aristófanes y sobre todo Platón. La paradoja «solo sé que no sé nada» resume su virtud epistémica; su muerte simboliza el conflicto entre ley y conciencia.",
+  "imagen": "/portraits/socrates.jpg"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "zenon_citio",
+  "nombre": "Zenón de Citio",
+  "nacimiento": {
+    "año": -334,
+    "lugar": "Citio (Kition)",
+    "coords": [
+      33.63,
+      34.92
+    ]
+  },
+  "muerte": {
+    "año": -262,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador del estoicismo",
+  "eventos": [
+    {
+      "año": -312,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Naufragio en el Pireo; descubre la librería y la filosofía crítica."
+    },
+    {
+      "año": -300,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Estudia con Crates el Cinico y con estoicos mayores; funda la escuela en la Stoa Pintada."
+    },
+    {
+      "año": -280,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Sistematiza lógica, física y ética: vivir conforme a la naturaleza y al logos."
+    },
+    {
+      "año": -262,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Muere en Atenas; Crisipo será el gran sistematizador del estoicismo."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "epicuro",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -306,
+        -262
+      ],
+      "descripcion": "Dos escuelas helenísticas vecinas: placer vs deber cósmico."
+    },
+    {
+      "id": "diogenes_sinope",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -323,
+        -312
+      ],
+      "descripcion": "Posible encuentro en Atenas: el cinismo marca el tono ascético de la Stoa primitiva."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Citio (Kition)",
+        "coords": [
+          33.63,
+          34.92
+        ]
+      },
+      "hasta": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "año": -312,
+      "descripcion": "Llegada a Atenas tras el naufragio."
+    }
+  ],
+  "descripcion": "Zenón de Citio funda el estoicismo en el ágora: virtud conforme a la naturaleza, apatheía como serenidad y cosmos racional. La Stoa rivaliza con el Jardín epicúreo. Su obra directa es fragmentaria; el estoicismo imperial desciende de esta raíz.",
+  "imagen": "/portraits/zenon_citio.jpg"
+}

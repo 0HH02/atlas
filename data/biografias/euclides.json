@@ -1,0 +1,127 @@
+{
+  "id": "euclides",
+  "nombre": "Euclides de Alejandría",
+  "nacimiento": {
+    "año": -325,
+    "lugar": "Alejandría",
+    "coords": [
+      29.92,
+      31.2
+    ]
+  },
+  "muerte": {
+    "año": -265,
+    "lugar": "Alejandría",
+    "coords": [
+      29.92,
+      31.2
+    ]
+  },
+  "ocupacion": "Matemático — Autor de los Elementos y docente en el Museo de Alejandría",
+  "eventos": [
+    {
+      "año": -325,
+      "lugar": {
+        "nombre": "Alejandría",
+        "coords": [
+          29.92,
+          31.2
+        ]
+      },
+      "descripcion": "Nacimiento hacia esta fecha; las fuentes antiguas no lo fechan con certeza."
+    },
+    {
+      "año": -315,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Formación en geometría en la órbita de la Academia platónica, según la reconstrucción habitual de los historiadores de las matemáticas."
+    },
+    {
+      "año": -300,
+      "lugar": {
+        "nombre": "Alejandría",
+        "coords": [
+          29.92,
+          31.2
+        ]
+      },
+      "descripcion": "Compone los Elementos, obra que sistematiza la geometría plana y sólida, la proporción y la teoría de números."
+    },
+    {
+      "año": -285,
+      "lugar": {
+        "nombre": "Alejandría",
+        "coords": [
+          29.92,
+          31.2
+        ]
+      },
+      "descripcion": "Ejerce la docencia en Alejandría bajo el reinado de Ptolomeo I; en la tradición figura la anécdota del «camino real» a la geometría."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "ptolomeo_i",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -323,
+        -283
+      ],
+      "descripcion": "Según Proclo, vivió en tiempo del primer Ptolomeo; la enseñanza euclidiana encaja con el mecenazgo del Museo y la corte lagida."
+    },
+    {
+      "id": "eudoxo",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -300,
+        -265
+      ],
+      "descripcion": "La teoría de proporciones de Eudoxo (libro V) y resultados de exhaustión (libro XII) se integran en los Elementos."
+    },
+    {
+      "id": "teeteto",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -300,
+        -265
+      ],
+      "descripcion": "Proclo atribuye a Teeteto gran parte del libro X sobre magnitudes inconmensurables; Euclides la unifica en la obra."
+    },
+    {
+      "id": "arquimedes",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -287,
+        -265
+      ],
+      "descripcion": "La tradición escolástica vincula a ambos; en lo conservado, Arquímedes cita resultados vinculados a la obra euclidiana."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "hasta": {
+        "nombre": "Alejandría",
+        "coords": [
+          29.92,
+          31.2
+        ]
+      },
+      "año": -305,
+      "descripcion": "Traslado a la Alejandría helenística para enseñar en el entorno del Museo y la biblioteca."
+    }
+  ],
+  "descripcion": "Euclides de Alejandría es la figura central de la geometría griega antigua. Poco se sabe de su vida con seguridad: Proclo lo sitúa después del círculo de Platón y en tiempos de Ptolomeo I, y la historiografía moderna suele fechar su actividad alrededor del 300 a.C. Sus Elementos recogen y ordenan el saber de predecesores como Eudoxo y Teeteto y modelaron la enseñanza matemática durante siglos. También se le atribuyen obras como Datos, Óptica y Fenómenos.",
+  "imagen": "/portraits/euclides.jpg"
+}

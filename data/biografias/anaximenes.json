@@ -1,0 +1,90 @@
+{
+  "id": "anaximenes",
+  "nombre": "Anaxímenes",
+  "nacimiento": {
+    "año": -585,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "muerte": {
+    "año": -524,
+    "lugar": "Mileto",
+    "coords": [
+      27.28,
+      37.53
+    ]
+  },
+  "ocupacion": "Filósofo naturalista — Escuela jónica (presocrático)",
+  "eventos": [
+    {
+      "año": -565,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Formula el aire (pneuma) como arjé único, común a alma y cosmos."
+    },
+    {
+      "año": -540,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Explica los cambios por condensación y rarefacción del aire en fuego, viento, nube, agua y tierra."
+    },
+    {
+      "año": -530,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Participa en el debate milesio sobre la forma y el soporte de la Tierra."
+    },
+    {
+      "año": -524,
+      "lugar": {
+        "nombre": "Mileto",
+        "coords": [
+          27.28,
+          37.53
+        ]
+      },
+      "descripcion": "Cierra la tríada clásica de la escuela jónica; obra conocida solo por testimonios y fragmentos."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "anaximandro",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -585,
+        -545
+      ],
+      "descripcion": "Formación en la línea milesia posterior a Tales."
+    },
+    {
+      "id": "tales_mileto",
+      "tipo": "contemporaneos",
+      "periodo": [
+        -585,
+        -546
+      ],
+      "descripcion": "Mundo intelectual común de la polis jónica."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Anaxímenes unifica el monismo jónico: el aire es el principio de todo y se transforma por densidad. Identifica el alma con el soplo vital y ofrece un mecanismo físico claro para explicar el cambio, puente entre Tales y Anaximandro y la física posterior.",
+  "imagen": "/portraits/anaximenes.jpg"
+}

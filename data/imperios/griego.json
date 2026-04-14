@@ -1,0 +1,72 @@
+{
+  "id": "griego",
+  "nombre": "Mundo Griego / Macedonio",
+  "color": "#5B8DBE",
+  "colorBorde": "#3A6B9F",
+  "periodo": { "inicio": -500, "fin": -146 },
+  "capital": { "nombre": "Atenas / Pella", "coords": [23.72, 37.97] },
+  "snapshots": [
+    {
+      "año": -500,
+      "etiqueta": "Ciudades-Estado griegas — pre-Guerras Médicas",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [20.0, 35.0], [21.5, 35.5], [23.0, 36.0], [24.5, 35.5],
+            [26.0, 36.0], [27.5, 37.0], [28.0, 38.5], [27.0, 39.5],
+            [25.5, 40.0], [24.0, 40.5], [22.5, 40.0], [21.0, 39.0],
+            [20.0, 38.0], [19.5, 36.5], [20.0, 35.0]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -323,
+      "etiqueta": "Imperio de Alejandro Magno en su apogeo",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [20.0, 35.0], [22.0, 34.0], [25.0, 31.5], [28.0, 31.0],
+            [31.0, 31.5], [33.0, 32.0], [35.0, 33.0], [37.0, 34.5],
+            [40.0, 36.0], [43.0, 37.5], [47.0, 38.0], [51.0, 37.5],
+            [55.0, 37.0], [59.0, 36.0], [63.0, 35.0], [67.0, 33.0],
+            [70.0, 30.0], [70.0, 27.0], [68.0, 25.0], [64.0, 25.5],
+            [60.0, 26.0], [55.0, 24.0], [50.0, 23.5], [45.0, 25.0],
+            [40.0, 27.5], [36.0, 29.0], [33.0, 30.0], [30.0, 29.0],
+            [28.0, 30.5], [25.0, 31.0], [22.0, 33.0], [20.5, 35.5],
+            [19.5, 37.0], [20.0, 39.0], [22.0, 40.5], [24.5, 41.0],
+            [27.0, 40.0], [28.0, 38.0], [26.0, 36.5], [23.0, 35.5],
+            [20.0, 35.0]
+          ]]
+        }
+      }
+    },
+    {
+      "año": -200,
+      "etiqueta": "Reinos Helenísticos fragmentados",
+      "geojson": {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [[
+            [20.0, 35.0], [22.0, 34.5], [24.0, 35.0], [26.0, 36.0],
+            [28.0, 37.0], [30.0, 37.5], [32.0, 37.0], [34.0, 36.5],
+            [36.0, 37.0], [38.0, 38.0], [40.0, 38.5], [42.0, 38.0],
+            [44.0, 37.0], [42.0, 35.0], [40.0, 33.5], [38.0, 33.0],
+            [36.0, 33.5], [34.0, 34.0], [32.0, 35.0], [30.0, 35.5],
+            [28.0, 36.0], [26.0, 36.5], [24.0, 37.0], [22.0, 38.5],
+            [21.0, 39.5], [20.5, 38.0], [20.0, 36.5], [20.0, 35.0]
+          ]]
+        }
+      }
+    }
+  ],
+  "descripcion": "El mundo griego evolucionó desde las poleis independientes (Atenas, Esparta, Corinto) que resistieron la invasión persa, hasta el vasto imperio forjado por Alejandro Magno de Macedonia. Tras su muerte en 323 a.C., el imperio se fragmentó en los reinos helenísticos de los Diádocos: Ptolemaico (Egipto), Seléucida (Asia) y Antigónida (Macedonia), difundiendo la cultura griega desde el Mediterráneo hasta la India."
+}

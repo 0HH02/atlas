@@ -1,0 +1,90 @@
+{
+  "id": "arquimedes",
+  "nombre": "Arquímedes de Siracusa",
+  "nacimiento": {
+    "año": -287,
+    "lugar": "Siracusa",
+    "coords": [
+      15.29,
+      37.07
+    ]
+  },
+  "muerte": {
+    "año": -212,
+    "lugar": "Siracusa",
+    "coords": [
+      15.29,
+      37.07
+    ]
+  },
+  "ocupacion": "Matemático e ingeniero — Física y mecánica",
+  "eventos": [
+    {
+      "año": -260,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Tratados sobre la esfera y el cilindro; aproximación a π y cuadratura de la parábola."
+    },
+    {
+      "año": -250,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Formulación del principio hidrostático y estudios sobre centros de gravedad."
+    },
+    {
+      "año": -225,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Defensa de la polis con máquinas de asedio durante el conflicto con Roma."
+    },
+    {
+      "año": -212,
+      "lugar": {
+        "nombre": "Siracusa",
+        "coords": [
+          15.29,
+          37.07
+        ]
+      },
+      "descripcion": "Caída de Siracusa en el asedio romano; muere según la tradición mientras dibuja."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "euclides",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [
+        -300,
+        -265
+      ],
+      "descripcion": "La tradición escolar vincula la geometría alejandrina con su obra."
+    },
+    {
+      "id": "claudio_marcelo",
+      "tipo": "rivales-politicos",
+      "periodo": [
+        -214,
+        -212
+      ],
+      "descripcion": "General romano ante el asedio de Siracusa; la tradición contrapone respeto y tragedia de su muerte."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Arquímedes fusiona geometría y mecánica: palancas, principio de flotación, cuadratura y espirales. Sus tratados influyen en toda la ciencia antigua y moderna. Murió en el saqueo romano de Siracusa; su «Eureka» y sus máquinas son icono de la inventiva helenística.",
+  "imagen": "/portraits/arquimedes.jpg"
+}

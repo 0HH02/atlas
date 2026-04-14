@@ -1,0 +1,90 @@
+{
+  "id": "antistenes",
+  "nombre": "Antístenes",
+  "nacimiento": {
+    "año": -445,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "muerte": {
+    "año": -365,
+    "lugar": "Atenas",
+    "coords": [
+      23.72,
+      37.97
+    ]
+  },
+  "ocupacion": "Filósofo — Fundador del cinismo",
+  "eventos": [
+    {
+      "año": -420,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Escucha a Sócrates; convierte la virtud en autosuficiencia y desprecio de las convenciones."
+    },
+    {
+      "año": -390,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Funda el círculo del Cinosarges, germen del cinismo."
+    },
+    {
+      "año": -380,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Enseña que solo la virtud es bien; la riqueza y el honor son indiferentes."
+    },
+    {
+      "año": -365,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [
+          23.72,
+          37.97
+        ]
+      },
+      "descripcion": "Muere en Atenas; Diógenes de Sinope será su heredero espiritual más famoso."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "socrates",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -420,
+        -399
+      ],
+      "descripcion": "Discípulo socrático; radicaliza el ascetismo."
+    },
+    {
+      "id": "diogenes_sinope",
+      "tipo": "maestro-alumno",
+      "periodo": [
+        -380,
+        -365
+      ],
+      "descripcion": "El cinismo se transmite de maestro a discípulo en la misma línea socrática."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Antístenes desvía el legado socrático hacia la autarquía radical y el desprecio del nomos. Su escuela en el Cinosarges prepara el cinismo de Diógenes. Escribió diálogos hoy perdidos; su virtud es conocimiento según la doxografía.",
+  "imagen": "/portraits/antistenes.jpg"
+}
