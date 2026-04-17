@@ -66,6 +66,24 @@
   ],
   "contactos": [
     {
+      "id": "xenofantes_colofon",
+      "tipo": "contemporaneos",
+      "periodo": [-515, -478],
+      "descripcion": "Precursor intelectual citado por la tradición como antecedente del eleatismo."
+    },
+    {
+      "id": "zenon_elea",
+      "tipo": "maestro-alumno",
+      "periodo": [-475, -450],
+      "descripcion": "Discípulo que defiende el monismo con paradojas dialécticas."
+    },
+    {
+      "id": "meliso_samos",
+      "tipo": "maestro-alumno",
+      "periodo": [-460, -420],
+      "descripcion": "Prolonga la doctrina del ser uno hacia la tesis del ser infinito."
+    },
+    {
       "id": "empedocles",
       "tipo": "contemporaneos",
       "periodo": [

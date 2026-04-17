@@ -52,5 +52,23 @@ export function useMapFocus() {
     });
   }, []);
 
-  return { mapRef, focusOnEmpire, resetView };
+  /** Centra el mapa principal en un punto (p. ej. lugar de un suceso vital). */
+  const focusOnLngLat = useCallback((lng: number, lat: number) => {
+    const map = mapRef.current;
+    if (!map) return;
+    const margin = 0.12;
+    map.fitBounds(
+      [
+        [lng - margin, lat - margin],
+        [lng + margin, lat + margin],
+      ],
+      {
+        padding: { top: 80, bottom: 140, left: 400, right: 40 },
+        duration: 1200,
+        maxZoom: 8,
+      }
+    );
+  }, []);
+
+  return { mapRef, focusOnEmpire, resetView, focusOnLngLat };
 }

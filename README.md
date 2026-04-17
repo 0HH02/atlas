@@ -35,7 +35,7 @@ src/
 
 ## Contribuir datos
 
-Toda la información histórica reside en archivos JSON y GeoJSON dentro de `/data`. Para contribuir:
+Toda la información histórica reside en archivos JSON y GeoJSON dentro de `/data` sacados de http://github.com/aourednik/historical-basemaps. Aconsejo remontarse a ese repositorio para encontrar apps similares. Para contribuir:
 
 1. Fork del repositorio
 2. Edita o crea archivos en `/data` siguiendo los esquemas existentes

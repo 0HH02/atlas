@@ -1,0 +1,87 @@
+{
+  "id": "zenon_elea",
+  "nombre": "Zenón de Elea",
+  "nacimiento": {
+    "año": -495,
+    "lugar": "Elea (Velia)",
+    "coords": [15.155, 40.161]
+  },
+  "muerte": {
+    "año": -430,
+    "lugar": "Elea (Velia)",
+    "coords": [15.155, 40.161]
+  },
+  "ocupacion": "Filósofo — Escuela eleática; paradojas del movimiento",
+  "eventos": [
+    {
+      "año": -495,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Nace en la colonia focia de Elea; Aristóteles lo consideró inventor de la dialéctica."
+    },
+    {
+      "año": -470,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Se forma como discípulo de Parménides y defiende el monismo del ser mediante argumentos indirectos."
+    },
+    {
+      "año": -450,
+      "lugar": {
+        "nombre": "Atenas",
+        "coords": [23.727, 37.971]
+      },
+      "descripcion": "Platón lo dramatiza en el diálogo Parménides visitando Atenas con su maestro y encontrando a un joven Sócrates (fecha literaria)."
+    },
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Elabora las paradojas de la pluralidad y del movimiento (Aquiles, flecha, estadio) conservadas por Aristóteles y Simplicio."
+    },
+    {
+      "año": -430,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Muere en su ciudad; Diógenes Laercio relata su participación en una conjura contra un tirano local."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "parmenides",
+      "tipo": "maestro-alumno",
+      "periodo": [-475, -430],
+      "descripcion": "Discípulo y defensor dialéctico de la doctrina parmenídea del ser uno."
+    },
+    {
+      "id": "socrates",
+      "tipo": "contemporaneos",
+      "periodo": [-450, -430],
+      "descripcion": "El Parménides platónico imagina su encuentro con Sócrates en Atenas."
+    },
+    {
+      "id": "meliso_samos",
+      "tipo": "contemporaneos",
+      "periodo": [-450, -430],
+      "descripcion": "Ambos prolongan el eleatismo en la generación posterior a Parménides."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": { "nombre": "Elea (Velia)", "coords": [15.155, 40.161] },
+      "hasta": { "nombre": "Atenas", "coords": [23.727, 37.971] },
+      "año": -450,
+      "descripcion": "Viaje legendario narrado por Platón junto a Parménides (valor cronológico discutido)."
+    }
+  ],
+  "descripcion": "Zenón sistematizó la defensa del eleatismo mediante argumentos que reducen al absurdo la pluralidad y el movimiento. Sus paradojas influyeron en la física y las matemáticas hasta el infinitesimal moderno. No debe confundirse con Zenón de Citio, fundador del estoicismo.",
+  "imagen": "/portraits/zenon_elea.jpg"
+}

@@ -12,7 +12,10 @@ import anaximandroData from '@data/biografias/anaximandro.json';
 import anaximenesData from '@data/biografias/anaximenes.json';
 import pitagorasData from '@data/biografias/pitagoras.json';
 import heraclitoData from '@data/biografias/heraclito.json';
+import xenofantesColofonData from '@data/biografias/xenofantes_colofon.json';
 import parmenidesData from '@data/biografias/parmenides.json';
+import zenonEleaData from '@data/biografias/zenon_elea.json';
+import melisoSamosData from '@data/biografias/meliso_samos.json';
 import protagorasData from '@data/biografias/protagoras.json';
 import empedoclesData from '@data/biografias/empedocles.json';
 import socratesData from '@data/biografias/socrates.json';
@@ -50,7 +53,10 @@ export function loadBiographies(): PersonData[] {
     anaximenesData,
     pitagorasData,
     heraclitoData,
+    xenofantesColofonData,
     parmenidesData,
+    zenonEleaData,
+    melisoSamosData,
     protagorasData,
     empedoclesData,
     socratesData,

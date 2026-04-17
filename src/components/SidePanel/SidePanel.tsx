@@ -31,6 +31,8 @@ interface SidePanelProps {
   onToggleAllMythology: () => void;
   onShowDetail: (detail: DetailView) => void;
   onTogglePanel: () => void;
+  /** Centrar el mapa principal en coordenadas (filósofo: lugares de la biografía). */
+  onFocusMapLocation: (lng: number, lat: number) => void;
 }
 
 export function SidePanel({
@@ -51,6 +53,7 @@ export function SidePanel({
   onToggleAllMythology,
   onShowDetail,
   onTogglePanel,
+  onFocusMapLocation,
 }: SidePanelProps) {
   const empireItems = empires.map((e) => ({
     id: e.id,
@@ -144,6 +147,7 @@ export function SidePanel({
               person={detailPhilosopher}
               currentYear={currentYear}
               allPhilosophers={philosophers}
+              onFocusMapLocation={onFocusMapLocation}
             />
           ) : detailMythologyItem ? (
             <MythologyCard item={detailMythologyItem} currentYear={currentYear} />

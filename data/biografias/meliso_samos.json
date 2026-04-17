@@ -1,0 +1,80 @@
+{
+  "id": "meliso_samos",
+  "nombre": "Meliso de Samos",
+  "nacimiento": {
+    "año": -470,
+    "lugar": "Samos",
+    "coords": [26.97, 37.69]
+  },
+  "muerte": {
+    "año": -420,
+    "lugar": "Samos",
+    "coords": [26.97, 37.69]
+  },
+  "ocupacion": "Filósofo y estratega — Escuela eleática",
+  "eventos": [
+    {
+      "año": -470,
+      "lugar": {
+        "nombre": "Samos",
+        "coords": [26.97, 37.69]
+      },
+      "descripcion": "Nace en la isla de Samos, centro jónico de poder naval y cultural en el siglo V a.C."
+    },
+    {
+      "año": -440,
+      "lugar": {
+        "nombre": "Samos",
+        "coords": [26.97, 37.69]
+      },
+      "descripcion": "Estratego samio: durante la revuelta contra Atenas (441–440 a.C.) derrota a la flota de Pericles según la tradición antigua."
+    },
+    {
+      "año": -435,
+      "lugar": {
+        "nombre": "Samos",
+        "coords": [26.97, 37.69]
+      },
+      "descripcion": "Escribe en prosa jónica una obra Sobre la naturaleza o Sobre el ser, conocida por fragmentos transmitidos por Simplicio."
+    },
+    {
+      "año": -425,
+      "lugar": {
+        "nombre": "Samos",
+        "coords": [26.97, 37.69]
+      },
+      "descripcion": "Sostiene que el ser es uno, eterno e ilimitado en magnitud, desarrollando el monismo parmenídeo en clave infinitista."
+    },
+    {
+      "año": -420,
+      "lugar": {
+        "nombre": "Samos",
+        "coords": [26.97, 37.69]
+      },
+      "descripcion": "Última generación eleática antes de la sofística plenamente ateniense."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "parmenides",
+      "tipo": "maestro-alumno",
+      "periodo": [-470, -450],
+      "descripcion": "La tradición lo cuenta como discípulo de Parménides; reelabora el ser como uno e infinito."
+    },
+    {
+      "id": "zenon_elea",
+      "tipo": "colaboradores-cientificos",
+      "periodo": [-450, -420],
+      "descripcion": "Continúa la línea argumentativa eleática frente a pluralistas y atomistas."
+    },
+    {
+      "id": "herodoto",
+      "tipo": "contemporaneos",
+      "periodo": [-450, -420],
+      "descripcion": "Mundo griego del conflicto ateniense-samio narrado en las historias de su época."
+    }
+  ],
+  "rutas": [],
+  "descripcion": "Meliso combinó la vida política-militar en Samos con la filosofía eleática. Extendió la tesis del ser inmutable afirmando además su infinitud espacial, en debate implícito con Parménides y Zenón. Sus argumentos fueron estudiados por Aristóteles y los atomistas.",
+  "imagen": "/portraits/meliso_samos.jpg"
+}

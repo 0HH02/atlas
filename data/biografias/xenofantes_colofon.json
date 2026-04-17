@@ -1,0 +1,101 @@
+{
+  "id": "xenofantes_colofon",
+  "nombre": "Jenófanes de Colofón",
+  "nacimiento": {
+    "año": -570,
+    "lugar": "Colofón (Jonia)",
+    "coords": [27.35, 38.14]
+  },
+  "muerte": {
+    "año": -478,
+    "lugar": "Elea (Velia)",
+    "coords": [15.155, 40.161]
+  },
+  "ocupacion": "Poeta y filósofo — precursor de la escuela eleática",
+  "eventos": [
+    {
+      "año": -570,
+      "lugar": {
+        "nombre": "Colofón (Jonia)",
+        "coords": [27.35, 38.14]
+      },
+      "descripcion": "Nace en la ciudad jónica de Colofón; se le atribuye florecer en la 60.ª Olimpiada (540–537 a.C.)."
+    },
+    {
+      "año": -545,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Tras ser expulsado de Colofón, se une a la colonia griega de Elea en Magna Grecia (testimonio de Diógenes Laercio)."
+    },
+    {
+      "año": -520,
+      "lugar": {
+        "nombre": "Zancle (Mesina)",
+        "coords": [15.554, 38.193]
+      },
+      "descripcion": "Reside en Sicilia; la tradición antigua lo sitúa también en Zancle y Catana como rapsoda itinerante."
+    },
+    {
+      "año": -500,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Compone sátiras y elegías contra Homero y Hesíodo; critica la antropomorfización de los dioses."
+    },
+    {
+      "año": -485,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Formula reflexiones sobre un dios supremo no semejante a los mortales (fragmentos B23–B26)."
+    },
+    {
+      "año": -478,
+      "lugar": {
+        "nombre": "Elea (Velia)",
+        "coords": [15.155, 40.161]
+      },
+      "descripcion": "Últimos años en la colonia eleática; Platón y Aristóteles lo vincularán retrospectivamente con el eleatismo."
+    }
+  ],
+  "contactos": [
+    {
+      "id": "anaximandro",
+      "tipo": "contemporaneos",
+      "periodo": [-560, -546],
+      "descripcion": "Recibe el legado de la investigación milesia sobre arché y cosmología antes de abandonar Jonia."
+    },
+    {
+      "id": "parmenides",
+      "tipo": "contemporaneos",
+      "periodo": [-515, -478],
+      "descripcion": "Figura intelectual anterior a Parménides; la tradición posterior lo consideró fundador del eleatismo."
+    },
+    {
+      "id": "heraclito",
+      "tipo": "rivales-politicos",
+      "periodo": [-500, -478],
+      "descripcion": "Contraste entre su dios inmóvil y el devenir heracliteo, leído por la tradición filosófica."
+    }
+  ],
+  "rutas": [
+    {
+      "desde": { "nombre": "Colofón (Jonia)", "coords": [27.35, 38.14] },
+      "hasta": { "nombre": "Elea (Velia)", "coords": [15.155, 40.161] },
+      "año": -545,
+      "descripcion": "Emigración a Occidente tras la presión persa sobre Jonia, hacia la colonia de Elea."
+    },
+    {
+      "desde": { "nombre": "Elea (Velia)", "coords": [15.155, 40.161] },
+      "hasta": { "nombre": "Siracusa", "coords": [15.29, 37.07] },
+      "año": -525,
+      "descripcion": "Itinerancia por el mundo griego; fuentes tardías lo relacionan con observaciones geológicas en Sicilia."
+    }
+  ],
+  "descripcion": "Jenófanes fue un rapsoda filosófico que criticó la teología homérica y defendió una noción más elevada de lo divino. Sus reflexiones sobre conocimiento (B34) y naturaleza (nubes, arco iris) prolongan la investigación milesia. Aunque los fragmentos no formulan el monismo parmenídeo, la tradición lo asoció a la escuela eleática por el énfasis en un dios no antropomórfico y eterno.",
+  "imagen": "/portraits/xenofantes_colofon.jpg"
+}

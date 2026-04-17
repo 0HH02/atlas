@@ -1,16 +1,9 @@
-import { useMemo, useState } from 'react';
 import type { PersonData, TimePoint } from '@/types';
-import { PlaceMapModal } from '@/components/PlaceMapModal/PlaceMapModal';
 import {
   displayNameForContactId,
   formatContactTipo,
   sortContactsByPeriod,
 } from '@/utils/contactDisplay';
-import {
-  buildLocationMapAnchors,
-  getAnchorById,
-  type LocationMapAnchor,
-} from '@/utils/philosopherLocations';
 import { formatYear } from '@/utils/time';
 import styles from './SidePanel.module.css';
 
@@ -19,12 +12,49 @@ interface PersonCardProps {
   currentYear: TimePoint;
   /** Para resolver nombres de los contactos que tienen biografía en el atlas. */
   allPhilosophers: PersonData[];
+  onFocusMapLocation: (lng: number, lat: number) => void;
 }
 
-export function PersonCard({ person, currentYear, allPhilosophers }: PersonCardProps) {
-  const [placeMapAnchor, setPlaceMapAnchor] = useState<LocationMapAnchor | null>(null);
-  const locationAnchors = useMemo(() => buildLocationMapAnchors(person), [person]);
+/** Icono compacto: centrar el mapa principal en el lugar. */
+function MapFocusIcon({
+  lng,
+  lat,
+  label,
+  onFocus,
+}: {
+  lng: number;
+  lat: number;
+  label: string;
+  onFocus: (lng: number, lat: number) => void;
+}) {
+  return (
+    <button
+      type="button"
+      className={styles.mapFocusIconBtn}
+      title={label}
+      aria-label={label}
+      onClick={() => onFocus(lng, lat)}
+    >
+      <svg viewBox="0 0 24 24" width={14} height={14} aria-hidden>
+        <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" strokeWidth="2" />
+        <path
+          d="M12 3v3M12 18v3M3 12h3M18 12h3"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+      </svg>
+    </button>
+  );
+}
 
+export function PersonCard({
+  person,
+  currentYear,
+  allPhilosophers,
+  onFocusMapLocation,
+}: PersonCardProps) {
   const isAlive =
     currentYear >= person.nacimiento.año && currentYear <= person.muerte.año;
   const age = isAlive ? currentYear - person.nacimiento.año : null;
@@ -62,48 +92,34 @@ export function PersonCard({ person, currentYear, allPhilosophers }: PersonCardP
       <div className={styles.detailGrid}>
         <div className={styles.detailItem}>
           <span className={styles.detailLabel}>Nacimiento</span>
-          <span className={styles.detailValue}>
-            {formatYear(person.nacimiento.año)}
-          </span>
+          <span className={styles.detailValue}>{formatYear(person.nacimiento.año)}</span>
         </div>
         <div className={styles.detailItem}>
           <span className={styles.detailLabel}>Lugar</span>
           <div className={styles.detailValueWithMap}>
             <span className={styles.detailValue}>{person.nacimiento.lugar}</span>
-            <button
-              type="button"
-              className={styles.mapLinkBtn}
-              onClick={() =>
-                setPlaceMapAnchor(
-                  getAnchorById(locationAnchors, `${person.id}-nac`) ?? null
-                )
-              }
-            >
-              Mapa histórico
-            </button>
+            <MapFocusIcon
+              lng={person.nacimiento.coords[0]}
+              lat={person.nacimiento.coords[1]}
+              label="Centrar mapa en el lugar de nacimiento"
+              onFocus={onFocusMapLocation}
+            />
           </div>
         </div>
         <div className={styles.detailItem}>
           <span className={styles.detailLabel}>Muerte</span>
-          <span className={styles.detailValue}>
-            {formatYear(person.muerte.año)}
-          </span>
+          <span className={styles.detailValue}>{formatYear(person.muerte.año)}</span>
         </div>
         <div className={styles.detailItem}>
           <span className={styles.detailLabel}>Lugar</span>
           <div className={styles.detailValueWithMap}>
             <span className={styles.detailValue}>{person.muerte.lugar}</span>
-            <button
-              type="button"
-              className={styles.mapLinkBtn}
-              onClick={() =>
-                setPlaceMapAnchor(
-                  getAnchorById(locationAnchors, `${person.id}-muerte`) ?? null
-                )
-              }
-            >
-              Mapa histórico
-            </button>
+            <MapFocusIcon
+              lng={person.muerte.coords[0]}
+              lat={person.muerte.coords[1]}
+              label="Centrar mapa en el lugar de muerte"
+              onFocus={onFocusMapLocation}
+            />
           </div>
         </div>
       </div>
@@ -118,20 +134,16 @@ export function PersonCard({ person, currentYear, allPhilosophers }: PersonCardP
                 <li key={i} className={styles.eventItem}>
                   <span className={styles.eventYear}>{formatYear(ev.año)}</span>
                   <div className={styles.eventBody}>
-                    <span className={styles.eventPlace}>{ev.lugar.nombre}</span>
+                    <span className={styles.eventPlaceRow}>
+                      <span className={styles.eventPlace}>{ev.lugar.nombre}</span>
+                      <MapFocusIcon
+                        lng={ev.lugar.coords[0]}
+                        lat={ev.lugar.coords[1]}
+                        label={`Centrar mapa: ${ev.lugar.nombre}`}
+                        onFocus={onFocusMapLocation}
+                      />
+                    </span>
                     <span className={styles.eventDesc}>{ev.descripcion}</span>
-                    <button
-                      type="button"
-                      className={styles.mapLinkBtn}
-                      onClick={() =>
-                        setPlaceMapAnchor(
-                          getAnchorById(locationAnchors, `${person.id}-ev-${i}`) ??
-                            null
-                        )
-                      }
-                    >
-                      Ver mapa
-                    </button>
                   </div>
                 </li>
               );
@@ -159,34 +171,18 @@ export function PersonCard({ person, currentYear, allPhilosophers }: PersonCardP
                       <span className={styles.eventDesc}>{r.descripcion}</span>
                     )}
                     <div className={styles.routeMapRow}>
-                      <button
-                        type="button"
-                        className={styles.mapLinkBtn}
-                        onClick={() =>
-                          setPlaceMapAnchor(
-                            getAnchorById(
-                              locationAnchors,
-                              `${person.id}-ruta-${i}-desde`
-                            ) ?? null
-                          )
-                        }
-                      >
-                        Mapa: salida
-                      </button>
-                      <button
-                        type="button"
-                        className={styles.mapLinkBtn}
-                        onClick={() =>
-                          setPlaceMapAnchor(
-                            getAnchorById(
-                              locationAnchors,
-                              `${person.id}-ruta-${i}-hasta`
-                            ) ?? null
-                          )
-                        }
-                      >
-                        Mapa: llegada
-                      </button>
+                      <MapFocusIcon
+                        lng={r.desde.coords[0]}
+                        lat={r.desde.coords[1]}
+                        label={`Centrar mapa: ${r.desde.nombre} (salida)`}
+                        onFocus={onFocusMapLocation}
+                      />
+                      <MapFocusIcon
+                        lng={r.hasta.coords[0]}
+                        lat={r.hasta.coords[1]}
+                        label={`Centrar mapa: ${r.hasta.nombre} (llegada)`}
+                        onFocus={onFocusMapLocation}
+                      />
                     </div>
                   </div>
                 </li>
@@ -223,13 +219,6 @@ export function PersonCard({ person, currentYear, allPhilosophers }: PersonCardP
       )}
 
       <p className={styles.description}>{person.descripcion}</p>
-
-      <PlaceMapModal
-        open={placeMapAnchor !== null}
-        anchor={placeMapAnchor}
-        onClose={() => setPlaceMapAnchor(null)}
-        philosopherName={person.nombre}
-      />
     </div>
   );
 }

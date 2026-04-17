@@ -3,6 +3,7 @@ import { MapView } from './components/Map/MapView';
 import { Timeline } from './components/Timeline/Timeline';
 import { SidePanel, type DetailView } from './components/SidePanel/SidePanel';
 import { EventJumpToast } from './components/EventJumpToast/EventJumpToast';
+import { YearEventsDrawer } from './components/YearEventsDrawer/YearEventsDrawer';
 import { useTimeline } from './hooks/useTimeline';
 import { useBasemapEmpires } from './hooks/useBasemapEmpires';
 import { useMarkers } from './hooks/useMarkers';
@@ -76,7 +77,7 @@ export default function App() {
     philosophers, mythology, currentYear, selectedPhilosopherIds, selectedMythologyIds
   );
   const animatedPhilosopherPins = useAnimatedPhilosopherPins(philosopherPins, speed);
-  const { mapRef, focusOnEmpire, resetView } = useMapFocus();
+  const { mapRef, focusOnEmpire, resetView, focusOnLngLat } = useMapFocus();
 
   const contactEdgesGeoJSON = useMemo(
     () =>
@@ -209,6 +210,12 @@ export default function App() {
         onDismissAt={dismissJumpAt}
       />
 
+      <YearEventsDrawer
+        currentYear={currentYear}
+        philosophers={philosophers}
+        selectedPhilosopherIds={selectedPhilosopherIds}
+      />
+
       <MapView
         mapRef={mapRef}
         empiresGeoJSON={empiresGeoJSON}
@@ -241,6 +248,7 @@ export default function App() {
         onToggleAllMythology={handleToggleAllMythology}
         onShowDetail={handleShowDetail}
         onTogglePanel={handleTogglePanel}
+        onFocusMapLocation={focusOnLngLat}
       />
 
       <Timeline
